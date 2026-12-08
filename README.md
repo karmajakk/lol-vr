@@ -1,5 +1,10 @@
 # Lands of Lore VR (lol-vr)
 
+> **This repository is archived.** The project goes on in
+> [lol-vr-3d](https://github.com/karmajakk/lol-vr-3d), Lands of Lore in a real 3D dungeon in VR, whose
+> history includes this one. The releases below stay downloadable here:
+> [all the virtual screen versions](https://github.com/karmajakk/lol-vr/releases).
+
 *Lands of Lore: The Throne of Chaos* (Westwood, 1993) in virtual reality on Meta Quest 3,
 standalone (no PC needed). The original game runs on [ScummVM](https://www.scummvm.org).
 
